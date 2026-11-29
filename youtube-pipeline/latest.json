@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-29T06:23:00Z",
+  "updated_at": "2026-11-29T13:10:07Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 494,
+    "video_count": 496,
     "view_count": 5620
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-11-29T06:00:11Z",
-    "finished_at": "2026-11-29T06:22:59Z",
+    "pipeline": "shorts",
+    "started_at": "2026-11-29T13:00:17Z",
+    "finished_at": "2026-11-29T13:10:07Z",
     "status": "success",
-    "duration_seconds": 1368.1,
-    "video_url": "https://www.youtube.com/watch?v=eEYbZcNi46U",
-    "video_title": "LoRA: fine-tuning with a tiny add-on: make big models small and fast | AI Lesson 145",
+    "duration_seconds": 590.2,
+    "video_url": "https://www.youtube.com/watch?v=6JmrtsqDgnI",
+    "video_title": "MacBook Air Black Friday Deal: $300 Off M5 Model #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-11-29T11:30:00Z",
+  "next_run_at": "2026-11-30T05:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 371,
-    "runs_succeeded": 343,
-    "videos_published": 343
+    "runs_attempted": 372,
+    "runs_succeeded": 344,
+    "videos_published": 344
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-11-29T11:30:00Z",
+      "next_run_at": "2026-11-30T08:30:00Z",
       "totals": {
         "runs_attempted": 75,
         "runs_succeeded": 75,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-11-28T13:00:20Z",
-        "finished_at": "2026-11-28T13:11:39Z",
+        "started_at": "2026-11-29T13:00:17Z",
+        "finished_at": "2026-11-29T13:10:07Z",
         "status": "success",
-        "duration_seconds": 678.9,
-        "video_url": "https://www.youtube.com/watch?v=-9rYiaY1jEQ",
-        "video_title": "How a Month with iPhone Duo Changed My Habits #Shorts",
+        "duration_seconds": 590.2,
+        "video_url": "https://www.youtube.com/watch?v=6JmrtsqDgnI",
+        "video_title": "MacBook Air Black Friday Deal: $300 Off M5 Model #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-11-29T13:00:00Z",
+      "next_run_at": "2026-11-30T13:00:00Z",
       "totals": {
-        "runs_attempted": 104,
-        "runs_succeeded": 101,
-        "videos_published": 101
+        "runs_attempted": 105,
+        "runs_succeeded": 102,
+        "videos_published": 102
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-11-29T06:22:59Z"
+    "checked_at": "2026-11-29T13:10:07Z"
   }
 }
