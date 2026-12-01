@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T20:36:08Z",
+  "updated_at": "2026-12-01T14:31:46Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1198.5088477233749,
-    "total_value_usd": 1198.5088477233749,
-    "pnl_usd": 26.98,
-    "pnl_pct": 2.3
+    "balance_usd": 1196.4225441800274,
+    "total_value_usd": 1196.4225441800274,
+    "pnl_usd": 24.9,
+    "pnl_pct": 2.13
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 356.2630425,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.10735195201927854
+      "unrealized_pnl": -2.004720299318957
     },
     {
       "asset": "MSFT",
@@ -22,7 +22,7 @@
       "entry": 496.1479499999999,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -1.5884244697152878
+      "unrealized_pnl": -2.976641261392034
     },
     {
       "asset": "SPY",
@@ -30,7 +30,7 @@
       "entry": 701.1453975,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.4176613478465572
+      "unrealized_pnl": 1.4767223632965762
     },
     {
       "asset": "META",
@@ -38,7 +38,7 @@
       "entry": 609.514605,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 3.5890128609182406
+      "unrealized_pnl": 3.904010973227622
     },
     {
       "asset": "QQQ",
@@ -46,7 +46,7 @@
       "entry": 647.16342,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.278741543168857
+      "unrealized_pnl": 2.5048545687750154
     },
     {
       "asset": "TSLA",
@@ -54,7 +54,7 @@
       "entry": 399.47963999999996,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 4.119821879382906
+      "unrealized_pnl": 4.264632538569444
     },
     {
       "asset": "NVDA",
@@ -62,7 +62,7 @@
       "entry": 151.825875,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.08880812038988424
+      "unrealized_pnl": 0.38353118414120185
     },
     {
       "asset": "AMZN",
@@ -70,7 +70,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.09636430186766515
+      "unrealized_pnl": -0.20987034545950703
     },
     {
       "asset": "GOOG",
@@ -78,7 +78,7 @@
       "entry": 287.9388975,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.03438546996686997
+      "unrealized_pnl": 0.14619231436351915
     },
     {
       "asset": "AVGO",
@@ -86,13 +86,13 @@
       "entry": 328.60422,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.02191758542973778
+      "unrealized_pnl": 0.15446969604678001
     }
   ],
   "last_decision": {
-    "at": "2026-11-30T20:36:08Z",
+    "at": "2026-12-01T14:31:46Z",
     "asset": "SPY",
-    "action": "sell",
-    "rationale": "Price 734.27 is within 0.3\u202f% of TP and P&L is positive; closing frees exposure and captures gain."
+    "action": "hold",
+    "rationale": "Price 735.65 just above EMA20, positive MACD, RSI 62 (overbought but trend intact). Small profit; keep position."
   }
 }
