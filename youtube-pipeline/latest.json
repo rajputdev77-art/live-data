@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-01T13:32:04Z",
+  "updated_at": "2026-12-02T05:22:01Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 502,
-    "view_count": 5792
+    "video_count": 503,
+    "view_count": 5832
   },
   "last_run": {
-    "pipeline": "shorts",
-    "started_at": "2026-12-01T13:00:21Z",
-    "finished_at": "2026-12-01T13:09:49Z",
+    "pipeline": "teaching",
+    "started_at": "2026-12-02T05:00:04Z",
+    "finished_at": "2026-12-02T05:22:01Z",
     "status": "success",
-    "duration_seconds": 568.7,
-    "video_url": "https://www.youtube.com/watch?v=ArOmo0Xw8to",
-    "video_title": "Apple Cyber Monday Deals You Can Grab Now #Shorts",
+    "duration_seconds": 1316.4,
+    "video_url": "https://www.youtube.com/watch?v=IWdJNgTIbwU",
+    "video_title": "Flash Attention: Make Transformers Faster and Smaller | AI Lesson 148",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-02T05:00:00Z",
+  "next_run_at": "2026-12-02T10:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 376,
-    "runs_succeeded": 348,
-    "videos_published": 348
+    "runs_attempted": 377,
+    "runs_succeeded": 349,
+    "videos_published": 349
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-02T13:30:00Z",
+      "next_run_at": "2026-12-02T10:00:00Z",
       "totals": {
         "runs_attempted": 76,
         "runs_succeeded": 76,
@@ -98,20 +98,20 @@
     "teaching": {
       "last_run": {
         "pipeline": "teaching",
-        "started_at": "2026-12-01T05:00:16Z",
-        "finished_at": "2026-12-01T05:21:27Z",
+        "started_at": "2026-12-02T05:00:04Z",
+        "finished_at": "2026-12-02T05:22:01Z",
         "status": "success",
-        "duration_seconds": 1270.9,
-        "video_url": "https://www.youtube.com/watch?v=tQ2oxws8leI",
-        "video_title": "Speculative Decoding: Guess Fast, Verify Once for Lightning\u2011Fast AI | AI Lesson 147",
+        "duration_seconds": 1316.4,
+        "video_url": "https://www.youtube.com/watch?v=IWdJNgTIbwU",
+        "video_title": "Flash Attention: Make Transformers Faster and Smaller | AI Lesson 148",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-02T05:00:00Z",
+      "next_run_at": "2026-12-03T05:00:00Z",
       "totals": {
-        "runs_attempted": 150,
-        "runs_succeeded": 147,
-        "videos_published": 147
+        "runs_attempted": 151,
+        "runs_succeeded": 148,
+        "videos_published": 148
       }
     },
     "shorts": {
@@ -137,6 +137,6 @@
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-01T13:09:49Z"
+    "checked_at": "2026-12-02T05:22:01Z"
   }
 }
