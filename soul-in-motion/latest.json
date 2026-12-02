@@ -1,41 +1,23 @@
 {
-  "updated_at": "2026-12-01T09:03:15Z",
+  "updated_at": "2026-12-02T13:30:23Z",
   "totals": {
-    "blogs": 225,
+    "blogs": 226,
     "videos": 36,
     "reels": 79,
-    "shorts": 78,
+    "shorts": 79,
     "platforms_active": 9
   },
   "streak_days": 7,
-  "last_publish_at": "2026-12-01T09:03:15Z",
+  "last_publish_at": "2026-12-02T13:30:23Z",
   "today": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "entries_processed": 1,
     "published": [
       {
         "platform": "wordpress",
         "url": null,
-        "at": "2026-12-01T09:02:19Z",
-        "entry_ts": "2:16 PM"
-      },
-      {
-        "platform": "blogger",
-        "url": null,
-        "at": "2026-12-01T09:02:26Z",
-        "entry_ts": "2:16 PM"
-      },
-      {
-        "platform": "devto",
-        "url": null,
-        "at": "2026-12-01T09:02:29Z",
-        "entry_ts": "2:16 PM"
-      },
-      {
-        "platform": "instagram",
-        "url": null,
-        "at": "2026-12-01T09:03:15Z",
-        "entry_ts": "2:16 PM"
+        "at": "2026-12-02T13:30:23Z",
+        "entry_ts": "6:43 PM"
       }
     ]
   },
@@ -49,5 +31,5 @@
     "source": "output/ folder counts + state/publish_tracker.json",
     "notes": "Counts represent content the engine has generated. Each blog typically reaches 4\u20135 platforms (Dev.to, Hashnode, WordPress, Blogger, Medium queue). Each reel is uploaded to Instagram + YouTube. publish_tracker.json began tracking partway through; older publishes are reflected only in counters, not history."
   },
-  "last_publish_at_date_cache": "2026-12-01"
+  "last_publish_at_date_cache": "2026-12-02"
 }
