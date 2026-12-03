@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-03T05:21:11Z",
+  "updated_at": "2026-12-03T13:07:01Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 506,
-    "view_count": 5920
+    "video_count": 507,
+    "view_count": 6054
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-12-03T05:00:09Z",
-    "finished_at": "2026-12-03T05:21:11Z",
+    "pipeline": "shorts",
+    "started_at": "2026-12-03T13:00:23Z",
+    "finished_at": "2026-12-03T13:07:00Z",
     "status": "success",
-    "duration_seconds": 1261.5,
-    "video_url": "https://www.youtube.com/watch?v=VUKpMeJe-HM",
-    "video_title": "Batching: How to Serve Thousands of AI Requests Fast | AI Lesson 149",
+    "duration_seconds": 397.1,
+    "video_url": "https://www.youtube.com/watch?v=-i2oJhDxNQk",
+    "video_title": "Google lets you block AI training without losing search history #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-03T10:00:00Z",
+  "next_run_at": "2026-12-04T05:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 379,
-    "runs_succeeded": 351,
-    "videos_published": 351
+    "runs_attempted": 380,
+    "runs_succeeded": 352,
+    "videos_published": 352
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-03T10:00:00Z",
+      "next_run_at": "2026-12-04T10:00:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-12-02T13:00:27Z",
-        "finished_at": "2026-12-02T13:09:45Z",
+        "started_at": "2026-12-03T13:00:23Z",
+        "finished_at": "2026-12-03T13:07:00Z",
         "status": "success",
-        "duration_seconds": 558.0,
-        "video_url": "https://www.youtube.com/watch?v=dKLTdFlZq3g",
-        "video_title": "Cyber Monday Apple Deals: AirPods, iPads, MacBooks #Shorts",
+        "duration_seconds": 397.1,
+        "video_url": "https://www.youtube.com/watch?v=-i2oJhDxNQk",
+        "video_title": "Google lets you block AI training without losing search history #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-03T13:00:00Z",
+      "next_run_at": "2026-12-04T13:00:00Z",
       "totals": {
-        "runs_attempted": 108,
-        "runs_succeeded": 105,
-        "videos_published": 105
+        "runs_attempted": 109,
+        "runs_succeeded": 106,
+        "videos_published": 106
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-03T05:21:11Z"
+    "checked_at": "2026-12-03T13:07:00Z"
   }
 }
