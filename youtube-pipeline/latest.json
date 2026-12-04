@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:08:36Z",
+  "updated_at": "2026-12-04T13:31:54Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-05T11:30:00Z",
+      "next_run_at": "2026-12-05T13:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -90,7 +90,7 @@
         "title": "CalmSpark ",
         "subscriber_count": 15,
         "video_count": 124,
-        "view_count": 3271
+        "view_count": 3289
       },
       "label": "KathaVerse",
       "channel_name": "CalmSpark"
