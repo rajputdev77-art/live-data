@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T14:31:10Z",
+  "updated_at": "2026-12-04T15:31:34Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1189.4199027003554,
-    "total_value_usd": 1189.4199027003554,
-    "pnl_usd": 17.9,
-    "pnl_pct": 1.53
+    "balance_usd": 1185.4872184441906,
+    "total_value_usd": 1185.4872184441906,
+    "pnl_usd": 13.96,
+    "pnl_pct": 1.19
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 356.2630425,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -2.2149162019001625
+      "unrealized_pnl": -2.4503356127911218
     },
     {
       "asset": "AMZN",
@@ -22,7 +22,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.015731089406168876
+      "unrealized_pnl": -0.15325553670994596
     },
     {
       "asset": "GOOG",
@@ -30,7 +30,7 @@
       "entry": 287.9388975,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.06425640469706696
+      "unrealized_pnl": -0.19075459212877036
     },
     {
       "asset": "SPY",
@@ -38,7 +38,7 @@
       "entry": 738.92928,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.7679913450827444
+      "unrealized_pnl": -1.3834523027472767
     },
     {
       "asset": "QQQ",
@@ -46,7 +46,7 @@
       "entry": 667.7637149999999,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -1.1310035079967227
+      "unrealized_pnl": -2.2110223971679663
     },
     {
       "asset": "META",
@@ -54,7 +54,7 @@
       "entry": 651.1153949999999,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -2.091029586889869
+      "unrealized_pnl": -2.6276040842354247
     },
     {
       "asset": "TSLA",
@@ -62,13 +62,13 @@
       "entry": 425.202495,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.11281687027478288
+      "unrealized_pnl": -1.2825425578196077
     }
   ],
   "last_decision": {
-    "at": "2026-12-04T14:31:10Z",
+    "at": "2026-12-04T15:31:34Z",
     "asset": "SPY",
-    "action": "hold",
-    "rationale": "price slightly below EMA20, modest downtrend, still within risk limits; no edge to add or reduce position"
+    "action": "sell",
+    "rationale": "Price 730.41 is below EMA20 (732.9), MACD -1.93 and RSI14 35 indicate short\u2011term weakness; reducing size limits downside while preserving upside potential."
   }
 }
