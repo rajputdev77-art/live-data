@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-06T06:22:26Z",
+  "updated_at": "2026-12-06T13:07:32Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 514,
+    "video_count": 515,
     "view_count": 6127
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-12-06T06:00:12Z",
-    "finished_at": "2026-12-06T06:22:26Z",
+    "pipeline": "shorts",
+    "started_at": "2026-12-06T13:00:28Z",
+    "finished_at": "2026-12-06T13:07:32Z",
     "status": "success",
-    "duration_seconds": 1334.4,
-    "video_url": "https://www.youtube.com/watch?v=Zu3kdXyinQ8",
-    "video_title": "Data Contamination: Why Benchmarks Can Mislead You | AI Lesson 152",
+    "duration_seconds": 423.4,
+    "video_url": "https://www.youtube.com/watch?v=Ni9ESuPRY60",
+    "video_title": "Explore Monster Hunter Wilds on Switch 2 #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-06T11:30:00Z",
+  "next_run_at": "2026-12-07T05:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 385,
-    "runs_succeeded": 357,
-    "videos_published": 357
+    "runs_attempted": 386,
+    "runs_succeeded": 358,
+    "videos_published": 358
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-06T11:30:00Z",
+      "next_run_at": "2026-12-07T08:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-12-05T13:00:13Z",
-        "finished_at": "2026-12-05T13:09:51Z",
+        "started_at": "2026-12-06T13:00:28Z",
+        "finished_at": "2026-12-06T13:07:32Z",
         "status": "success",
-        "duration_seconds": 578.5,
-        "video_url": "https://www.youtube.com/watch?v=ph1ibco5z6U",
-        "video_title": "Sony Preorders Refurbished PS5s Amid GTA 6 Hype #Shorts",
+        "duration_seconds": 423.4,
+        "video_url": "https://www.youtube.com/watch?v=Ni9ESuPRY60",
+        "video_title": "Explore Monster Hunter Wilds on Switch 2 #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-06T13:00:00Z",
+      "next_run_at": "2026-12-07T13:00:00Z",
       "totals": {
-        "runs_attempted": 111,
-        "runs_succeeded": 108,
-        "videos_published": 108
+        "runs_attempted": 112,
+        "runs_succeeded": 109,
+        "videos_published": 109
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-06T06:22:26Z"
+    "checked_at": "2026-12-06T13:07:32Z"
   }
 }
