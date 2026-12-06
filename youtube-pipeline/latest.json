@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-05T13:32:51Z",
+  "updated_at": "2026-12-06T06:22:26Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 513,
-    "view_count": 6111
+    "video_count": 514,
+    "view_count": 6127
   },
   "last_run": {
-    "pipeline": "shorts",
-    "started_at": "2026-12-05T13:00:13Z",
-    "finished_at": "2026-12-05T13:09:51Z",
+    "pipeline": "teaching",
+    "started_at": "2026-12-06T06:00:12Z",
+    "finished_at": "2026-12-06T06:22:26Z",
     "status": "success",
-    "duration_seconds": 578.5,
-    "video_url": "https://www.youtube.com/watch?v=ph1ibco5z6U",
-    "video_title": "Sony Preorders Refurbished PS5s Amid GTA 6 Hype #Shorts",
+    "duration_seconds": 1334.4,
+    "video_url": "https://www.youtube.com/watch?v=Zu3kdXyinQ8",
+    "video_title": "Data Contamination: Why Benchmarks Can Mislead You | AI Lesson 152",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-06T06:00:00Z",
+  "next_run_at": "2026-12-06T11:30:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 384,
-    "runs_succeeded": 356,
-    "videos_published": 356
+    "runs_attempted": 385,
+    "runs_succeeded": 357,
+    "videos_published": 357
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-06T13:30:00Z",
+      "next_run_at": "2026-12-06T11:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -98,20 +98,20 @@
     "teaching": {
       "last_run": {
         "pipeline": "teaching",
-        "started_at": "2026-12-05T06:00:13Z",
-        "finished_at": "2026-12-05T06:21:04Z",
+        "started_at": "2026-12-06T06:00:12Z",
+        "finished_at": "2026-12-06T06:22:26Z",
         "status": "success",
-        "duration_seconds": 1251.0,
-        "video_url": "https://www.youtube.com/watch?v=2dNB02wNUHI",
-        "video_title": "Benchmark: How AI Tests Its Skills and Why It Matters | AI Lesson 151",
+        "duration_seconds": 1334.4,
+        "video_url": "https://www.youtube.com/watch?v=Zu3kdXyinQ8",
+        "video_title": "Data Contamination: Why Benchmarks Can Mislead You | AI Lesson 152",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-06T06:00:00Z",
+      "next_run_at": "2026-12-07T05:00:00Z",
       "totals": {
-        "runs_attempted": 154,
-        "runs_succeeded": 151,
-        "videos_published": 151
+        "runs_attempted": 155,
+        "runs_succeeded": 152,
+        "videos_published": 152
       }
     },
     "shorts": {
@@ -137,6 +137,6 @@
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-05T13:09:51Z"
+    "checked_at": "2026-12-06T06:22:26Z"
   }
 }
