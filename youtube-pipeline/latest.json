@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-07T05:22:28Z",
+  "updated_at": "2026-12-07T13:09:18Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 516,
-    "view_count": 6144
+    "video_count": 518,
+    "view_count": 6163
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-12-07T05:00:03Z",
-    "finished_at": "2026-12-07T05:22:28Z",
+    "pipeline": "shorts",
+    "started_at": "2026-12-07T13:00:09Z",
+    "finished_at": "2026-12-07T13:09:18Z",
     "status": "success",
-    "duration_seconds": 1344.7,
-    "video_url": "https://www.youtube.com/watch?v=-nXLNFnAMUo",
-    "video_title": "Accuracy Precision Recall: Understand AI Metrics in Plain English | AI Lesson 153",
+    "duration_seconds": 549.1,
+    "video_url": "https://www.youtube.com/watch?v=wTHdgB7MbiU",
+    "video_title": "Will Any Game Match GTA\u202fVI Graphics for 10 Years? #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-07T08:30:00Z",
+  "next_run_at": "2026-12-08T05:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 387,
-    "runs_succeeded": 359,
-    "videos_published": 359
+    "runs_attempted": 388,
+    "runs_succeeded": 360,
+    "videos_published": 360
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-07T08:30:00Z",
+      "next_run_at": "2026-12-08T08:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-12-06T13:00:28Z",
-        "finished_at": "2026-12-06T13:07:32Z",
+        "started_at": "2026-12-07T13:00:09Z",
+        "finished_at": "2026-12-07T13:09:18Z",
         "status": "success",
-        "duration_seconds": 423.4,
-        "video_url": "https://www.youtube.com/watch?v=Ni9ESuPRY60",
-        "video_title": "Explore Monster Hunter Wilds on Switch 2 #Shorts",
+        "duration_seconds": 549.1,
+        "video_url": "https://www.youtube.com/watch?v=wTHdgB7MbiU",
+        "video_title": "Will Any Game Match GTA\u202fVI Graphics for 10 Years? #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-07T13:00:00Z",
+      "next_run_at": "2026-12-08T13:00:00Z",
       "totals": {
-        "runs_attempted": 112,
-        "runs_succeeded": 109,
-        "videos_published": 109
+        "runs_attempted": 113,
+        "runs_succeeded": 110,
+        "videos_published": 110
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-07T05:22:28Z"
+    "checked_at": "2026-12-07T13:09:18Z"
   }
 }
