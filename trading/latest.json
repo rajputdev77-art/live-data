@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T20:33:40Z",
+  "updated_at": "2026-12-07T14:35:00Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1182.1833523427204,
-    "total_value_usd": 1182.1833523427204,
-    "pnl_usd": 10.66,
-    "pnl_pct": 0.91
+    "balance_usd": 1181.8769116994886,
+    "total_value_usd": 1181.8769116994886,
+    "pnl_usd": 10.35,
+    "pnl_pct": 0.88
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 356.2630425,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -3.2406722064964533
+      "unrealized_pnl": -1.6263676746727962
     },
     {
       "asset": "AMZN",
@@ -22,7 +22,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.12151693180488846
+      "unrealized_pnl": 0.012728788942177278
     },
     {
       "asset": "GOOG",
@@ -30,7 +30,7 @@
       "entry": 287.9388975,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.28500814354846987
+      "unrealized_pnl": -0.07856615440653568
     },
     {
       "asset": "SPY",
@@ -38,7 +38,7 @@
       "entry": 738.92928,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -1.9534438492914612
+      "unrealized_pnl": -2.451983464075112
     },
     {
       "asset": "QQQ",
@@ -46,7 +46,7 @@
       "entry": 667.7637149999999,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -2.5812118999454756
+      "unrealized_pnl": -4.277614281605458
     },
     {
       "asset": "META",
@@ -54,23 +54,7 @@
       "entry": 651.1153949999999,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -3.2041297182676534
-    },
-    {
-      "asset": "TSLA",
-      "size": 0.08936025114933743,
-      "entry": 425.202495,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": -1.3808388340838809
-    },
-    {
-      "asset": "NVDA",
-      "size": 0.6856235565819861,
-      "entry": 138.60926999999998,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": -0.664554344688218
+      "unrealized_pnl": 0.2648582118793243
     },
     {
       "asset": "MSFT",
@@ -78,13 +62,13 @@
       "entry": 453.536655,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.17145725694367828
+      "unrealized_pnl": 0.056741026715789296
     }
   ],
   "last_decision": {
-    "at": "2026-12-04T20:33:40Z",
+    "at": "2026-12-07T14:35:00Z",
     "asset": "SPY",
     "action": "sell",
-    "rationale": "Price at 726.9 is below EMA20/EMA50, MACD negative and RSI low; continued downside risk. Mandatory stop breached, so exit required."
+    "rationale": "Price 723.83 is below long\u2011term EMA20 (731.7) and the position exceeds the 10\u202f% max\u2011position limit; exiting removes the breach and limits downside."
   }
 }
