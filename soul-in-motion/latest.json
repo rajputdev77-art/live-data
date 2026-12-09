@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09T11:03:01Z",
+  "updated_at": "2026-12-09T11:04:12Z",
   "totals": {
-    "blogs": 229,
+    "blogs": 231,
     "videos": 36,
-    "reels": 80,
+    "reels": 81,
     "shorts": 80,
     "platforms_active": 9
   },
   "streak_days": 7,
-  "last_publish_at": "2026-12-09T11:03:01Z",
+  "last_publish_at": "2026-12-09T11:04:12Z",
   "today": {
     "date": "2026-12-09",
     "entries_processed": 1,
@@ -17,6 +17,24 @@
         "platform": "wordpress",
         "url": null,
         "at": "2026-12-09T11:03:01Z",
+        "entry_ts": "4:15 PM"
+      },
+      {
+        "platform": "blogger",
+        "url": null,
+        "at": "2026-12-09T11:03:09Z",
+        "entry_ts": "4:15 PM"
+      },
+      {
+        "platform": "devto",
+        "url": null,
+        "at": "2026-12-09T11:03:12Z",
+        "entry_ts": "4:15 PM"
+      },
+      {
+        "platform": "instagram",
+        "url": null,
+        "at": "2026-12-09T11:04:12Z",
         "entry_ts": "4:15 PM"
       }
     ]
