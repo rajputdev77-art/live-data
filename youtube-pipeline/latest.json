@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-10T05:21:04Z",
+  "updated_at": "2026-12-10T13:10:53Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 524,
+    "video_count": 526,
     "view_count": 6239
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-12-10T05:00:20Z",
-    "finished_at": "2026-12-10T05:21:04Z",
+    "pipeline": "shorts",
+    "started_at": "2026-12-10T13:00:10Z",
+    "finished_at": "2026-12-10T13:10:53Z",
     "status": "success",
-    "duration_seconds": 1244.2,
-    "video_url": "https://www.youtube.com/watch?v=RfNeKhKi_6A",
-    "video_title": "Human Evaluation: Why People Still Decide AI Quality | AI Lesson 156",
+    "duration_seconds": 643.0,
+    "video_url": "https://www.youtube.com/watch?v=kWMvwnFHPyE",
+    "video_title": "Microsoft patches record 1,329 flaws, two are actively exploited #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-10T10:00:00Z",
+  "next_run_at": "2026-12-11T05:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 393,
-    "runs_succeeded": 365,
-    "videos_published": 365
+    "runs_attempted": 394,
+    "runs_succeeded": 366,
+    "videos_published": 366
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-10T10:00:00Z",
+      "next_run_at": "2026-12-11T10:00:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-12-09T13:00:15Z",
-        "finished_at": "2026-12-09T13:07:04Z",
+        "started_at": "2026-12-10T13:00:10Z",
+        "finished_at": "2026-12-10T13:10:53Z",
         "status": "success",
-        "duration_seconds": 408.2,
-        "video_url": "https://www.youtube.com/watch?v=lMqfMsr9NfE",
-        "video_title": "Intel Slides After Beating Nvidia to Naming Punch #Shorts",
+        "duration_seconds": 643.0,
+        "video_url": "https://www.youtube.com/watch?v=kWMvwnFHPyE",
+        "video_title": "Microsoft patches record 1,329 flaws, two are actively exploited #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-10T13:00:00Z",
+      "next_run_at": "2026-12-11T13:00:00Z",
       "totals": {
-        "runs_attempted": 115,
-        "runs_succeeded": 112,
-        "videos_published": 112
+        "runs_attempted": 116,
+        "runs_succeeded": 113,
+        "videos_published": 113
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-10T05:21:04Z"
+    "checked_at": "2026-12-10T13:10:53Z"
   }
 }
