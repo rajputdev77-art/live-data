@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10T19:36:31Z",
+  "updated_at": "2026-12-10T20:36:57Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1200.3603419171093,
-    "total_value_usd": 1200.3603419171093,
-    "pnl_usd": 28.84,
-    "pnl_pct": 2.46
+    "balance_usd": 1200.457318717247,
+    "total_value_usd": 1200.457318717247,
+    "pnl_usd": 28.93,
+    "pnl_pct": 2.47
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 356.2630425,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -3.4536707211120725
+      "unrealized_pnl": -4.008587903926461
     },
     {
       "asset": "AMZN",
@@ -22,7 +22,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.24847135142511728
+      "unrealized_pnl": -0.28664345732444335
     },
     {
       "asset": "META",
@@ -30,7 +30,7 @@
       "entry": 651.1153949999999,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.3534624574558701
+      "unrealized_pnl": -0.4530329827364957
     },
     {
       "asset": "NVDA",
@@ -38,7 +38,7 @@
       "entry": 128.174055,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.7403154975785049
+      "unrealized_pnl": -0.6474393844711788
     },
     {
       "asset": "AVGO",
@@ -46,7 +46,7 @@
       "entry": 302.8263375,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 4.541218360189257
+      "unrealized_pnl": 4.592073669059983
     },
     {
       "asset": "SPY",
@@ -54,7 +54,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.5915205896989324
+      "unrealized_pnl": 2.852516968013058
     },
     {
       "asset": "QQQ",
@@ -62,13 +62,37 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.7771470719065656
+      "unrealized_pnl": 1.9121178683325155
+    },
+    {
+      "asset": "MSFT",
+      "size": -0.11263544412155617,
+      "entry": 444.03787,
+      "tp": null,
+      "sl": null,
+      "unrealized_pnl": 0.23798405082111088
+    },
+    {
+      "asset": "GOOG",
+      "size": -0.11158638646085177,
+      "entry": 268.68559,
+      "tp": null,
+      "sl": null,
+      "unrealized_pnl": 0.08319769388134568
+    },
+    {
+      "asset": "TSLA",
+      "size": -0.08652015919709292,
+      "entry": 346.696565,
+      "tp": null,
+      "sl": null,
+      "unrealized_pnl": -0.07124372728845482
     }
   ],
   "last_decision": {
-    "at": "2026-12-10T19:36:31Z",
+    "at": "2026-12-10T20:36:57Z",
     "asset": "SPY",
     "action": "buy",
-    "rationale": "Short SPY is losing (~2.2% loss) and near the per\u2011asset exposure cap; closing eliminates further downside and frees margin for new opportunities."
+    "rationale": "SPY short is profitable (~2.3%) and trend remains bearish; buying $60 worth reduces exposure to comply with risk limits without exiting the position."
   }
 }
