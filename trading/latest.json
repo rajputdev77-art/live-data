@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10T17:35:39Z",
+  "updated_at": "2026-12-10T18:36:03Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1199.6353417757468,
-    "total_value_usd": 1199.6353417757468,
-    "pnl_usd": 28.11,
-    "pnl_pct": 2.4
+    "balance_usd": 1199.2565605194964,
+    "total_value_usd": 1199.2565605194964,
+    "pnl_usd": 27.73,
+    "pnl_pct": 2.37
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 356.2630425,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -3.2574878787029506
+      "unrealized_pnl": -3.8460364059303167
     },
     {
       "asset": "AMZN",
@@ -22,7 +22,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.1888542422115646
+      "unrealized_pnl": -0.2875012574570117
     },
     {
       "asset": "META",
@@ -30,7 +30,7 @@
       "entry": 651.1153949999999,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.156779938383041
+      "unrealized_pnl": -0.8402516921611197
     },
     {
       "asset": "NVDA",
@@ -38,7 +38,7 @@
       "entry": 128.174055,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.5273800187470729
+      "unrealized_pnl": -1.0755756131854455
     },
     {
       "asset": "AVGO",
@@ -46,7 +46,7 @@
       "entry": 302.8263375,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 4.500917926744522
+      "unrealized_pnl": 4.102711262945432
     },
     {
       "asset": "SPY",
@@ -54,7 +54,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.180203512482376
+      "unrealized_pnl": 2.876469167288718
     },
     {
       "asset": "QQQ",
@@ -62,21 +62,13 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.130026815069835
-    },
-    {
-      "asset": "TSLA",
-      "size": -0.0805746749699552,
-      "entry": 366.10185750000005,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": 1.182180149268003
+      "unrealized_pnl": 2.0803691351100597
     }
   ],
   "last_decision": {
-    "at": "2026-12-10T17:35:39Z",
+    "at": "2026-12-10T18:36:03Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Short is modestly profitable (~1.8%); within risk limits; no need to adjust size."
+    "rationale": "Short aligns with bearish EMA20, low RSI and negative MACD; position is profitable and within risk limits."
   }
 }
