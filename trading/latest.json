@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T15:33:01Z",
+  "updated_at": "2026-12-11T16:33:26Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1204.5293423646629,
-    "total_value_usd": 1204.5293423646629,
-    "pnl_usd": 33.01,
-    "pnl_pct": 2.82
+    "balance_usd": 1208.9613846664688,
+    "total_value_usd": 1208.9613846664688,
+    "pnl_usd": 37.44,
+    "pnl_pct": 3.2
   },
   "open_positions": [
     {
@@ -14,23 +14,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.0906361270324005
-    },
-    {
-      "asset": "META",
-      "size": 0.12292657442051645,
-      "entry": 651.1153949999999,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": 3.240910578600032
-    },
-    {
-      "asset": "NVDA",
-      "size": 0.45305421027964377,
-      "entry": 128.174055,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": -1.0529229026714646
+      "unrealized_pnl": -0.05117732093422191
     },
     {
       "asset": "SPY",
@@ -38,7 +22,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.626209981753347
+      "unrealized_pnl": 1.9373777681015143
     },
     {
       "asset": "QQQ",
@@ -46,7 +30,7 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.2844112192008903
+      "unrealized_pnl": 0.19355135767609874
     },
     {
       "asset": "MSFT",
@@ -54,7 +38,7 @@
       "entry": 444.03787,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.4548072807551078
+      "unrealized_pnl": 0.11577459394922475
     },
     {
       "asset": "GOOG",
@@ -62,7 +46,7 @@
       "entry": 268.68559,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.7315145992188947
+      "unrealized_pnl": 0.35212088525200125
     },
     {
       "asset": "TSLA",
@@ -70,13 +54,13 @@
       "entry": 346.696565,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.030579252465823707
+      "unrealized_pnl": -0.15473568091365225
     }
   ],
   "last_decision": {
-    "at": "2026-12-11T15:33:01Z",
+    "at": "2026-12-11T16:33:26Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Short is in profit (~$2.6), price below long\u2011term EMAs and RSI indicates overbought; no need to adjust."
+    "rationale": "Price is above intraday EMA20 but below long\u2011term EMAs and RSI is high; existing short is already profitable and within risk limits."
   }
 }
