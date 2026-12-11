@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-11T05:30:01Z",
+  "updated_at": "2026-12-11T13:10:03Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 527,
-    "view_count": 6243
+    "video_count": 529,
+    "view_count": 6257
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-12-11T05:00:11Z",
-    "finished_at": "2026-12-11T05:30:01Z",
+    "pipeline": "shorts",
+    "started_at": "2026-12-11T13:00:00Z",
+    "finished_at": "2026-12-11T13:10:03Z",
     "status": "success",
-    "duration_seconds": 1789.7,
-    "video_url": "https://www.youtube.com/watch?v=JGS60Uz3qlY",
-    "video_title": "Elo Ratings: How AI Leaderboards Rank Models Fairly | AI Lesson 157",
+    "duration_seconds": 602.5,
+    "video_url": "https://www.youtube.com/watch?v=j5pV4qPZyb4",
+    "video_title": "Nvidia launches Reflex 2 on all RTX GPUs #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-11T10:00:00Z",
+  "next_run_at": "2026-12-12T06:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 395,
-    "runs_succeeded": 367,
-    "videos_published": 367
+    "runs_attempted": 396,
+    "runs_succeeded": 368,
+    "videos_published": 368
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-11T10:00:00Z",
+      "next_run_at": "2026-12-12T11:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-12-10T13:00:10Z",
-        "finished_at": "2026-12-10T13:10:53Z",
+        "started_at": "2026-12-11T13:00:00Z",
+        "finished_at": "2026-12-11T13:10:03Z",
         "status": "success",
-        "duration_seconds": 643.0,
-        "video_url": "https://www.youtube.com/watch?v=kWMvwnFHPyE",
-        "video_title": "Microsoft patches record 1,329 flaws, two are actively exploited #Shorts",
+        "duration_seconds": 602.5,
+        "video_url": "https://www.youtube.com/watch?v=j5pV4qPZyb4",
+        "video_title": "Nvidia launches Reflex 2 on all RTX GPUs #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-11T13:00:00Z",
+      "next_run_at": "2026-12-12T13:00:00Z",
       "totals": {
-        "runs_attempted": 116,
-        "runs_succeeded": 113,
-        "videos_published": 113
+        "runs_attempted": 117,
+        "runs_succeeded": 114,
+        "videos_published": 114
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-11T05:30:01Z"
+    "checked_at": "2026-12-11T13:10:03Z"
   }
 }
