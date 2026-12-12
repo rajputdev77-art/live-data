@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-12T06:23:00Z",
+  "updated_at": "2026-12-12T13:09:46Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 530,
+    "video_count": 532,
     "view_count": 6292
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-12-12T06:00:08Z",
-    "finished_at": "2026-12-12T06:23:00Z",
+    "pipeline": "shorts",
+    "started_at": "2026-12-12T13:00:09Z",
+    "finished_at": "2026-12-12T13:09:46Z",
     "status": "success",
-    "duration_seconds": 1371.9,
-    "video_url": "https://www.youtube.com/watch?v=t34frZTyW64",
-    "video_title": "Adversarial Testing: How to Break Your Own AI and Make It Safer | AI Lesson 158",
+    "duration_seconds": 576.7,
+    "video_url": "https://www.youtube.com/watch?v=EJcI3n2t1o8",
+    "video_title": "Microsoft releases emergency IIS patch for active exploit #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-12T11:30:00Z",
+  "next_run_at": "2026-12-13T06:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 397,
-    "runs_succeeded": 369,
-    "videos_published": 369
+    "runs_attempted": 398,
+    "runs_succeeded": 370,
+    "videos_published": 370
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-12T11:30:00Z",
+      "next_run_at": "2026-12-13T11:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-12-11T13:00:00Z",
-        "finished_at": "2026-12-11T13:10:03Z",
+        "started_at": "2026-12-12T13:00:09Z",
+        "finished_at": "2026-12-12T13:09:46Z",
         "status": "success",
-        "duration_seconds": 602.5,
-        "video_url": "https://www.youtube.com/watch?v=j5pV4qPZyb4",
-        "video_title": "Nvidia launches Reflex 2 on all RTX GPUs #Shorts",
+        "duration_seconds": 576.7,
+        "video_url": "https://www.youtube.com/watch?v=EJcI3n2t1o8",
+        "video_title": "Microsoft releases emergency IIS patch for active exploit #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-12T13:00:00Z",
+      "next_run_at": "2026-12-13T13:00:00Z",
       "totals": {
-        "runs_attempted": 117,
-        "runs_succeeded": 114,
-        "videos_published": 114
+        "runs_attempted": 118,
+        "runs_succeeded": 115,
+        "videos_published": 115
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-12T06:23:00Z"
+    "checked_at": "2026-12-12T13:09:46Z"
   }
 }
