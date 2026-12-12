@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-11T13:32:34Z",
+  "updated_at": "2026-12-12T06:23:00Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 529,
-    "view_count": 6257
+    "video_count": 530,
+    "view_count": 6292
   },
   "last_run": {
-    "pipeline": "shorts",
-    "started_at": "2026-12-11T13:00:00Z",
-    "finished_at": "2026-12-11T13:10:03Z",
+    "pipeline": "teaching",
+    "started_at": "2026-12-12T06:00:08Z",
+    "finished_at": "2026-12-12T06:23:00Z",
     "status": "success",
-    "duration_seconds": 602.5,
-    "video_url": "https://www.youtube.com/watch?v=j5pV4qPZyb4",
-    "video_title": "Nvidia launches Reflex 2 on all RTX GPUs #Shorts",
+    "duration_seconds": 1371.9,
+    "video_url": "https://www.youtube.com/watch?v=t34frZTyW64",
+    "video_title": "Adversarial Testing: How to Break Your Own AI and Make It Safer | AI Lesson 158",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-12T06:00:00Z",
+  "next_run_at": "2026-12-12T11:30:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 396,
-    "runs_succeeded": 368,
-    "videos_published": 368
+    "runs_attempted": 397,
+    "runs_succeeded": 369,
+    "videos_published": 369
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-12T13:30:00Z",
+      "next_run_at": "2026-12-12T11:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -98,20 +98,20 @@
     "teaching": {
       "last_run": {
         "pipeline": "teaching",
-        "started_at": "2026-12-11T05:00:11Z",
-        "finished_at": "2026-12-11T05:30:01Z",
+        "started_at": "2026-12-12T06:00:08Z",
+        "finished_at": "2026-12-12T06:23:00Z",
         "status": "success",
-        "duration_seconds": 1789.7,
-        "video_url": "https://www.youtube.com/watch?v=JGS60Uz3qlY",
-        "video_title": "Elo Ratings: How AI Leaderboards Rank Models Fairly | AI Lesson 157",
+        "duration_seconds": 1371.9,
+        "video_url": "https://www.youtube.com/watch?v=t34frZTyW64",
+        "video_title": "Adversarial Testing: How to Break Your Own AI and Make It Safer | AI Lesson 158",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-12T06:00:00Z",
+      "next_run_at": "2026-12-13T06:00:00Z",
       "totals": {
-        "runs_attempted": 160,
-        "runs_succeeded": 157,
-        "videos_published": 157
+        "runs_attempted": 161,
+        "runs_succeeded": 158,
+        "videos_published": 158
       }
     },
     "shorts": {
@@ -137,6 +137,6 @@
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-11T13:10:03Z"
+    "checked_at": "2026-12-12T06:23:00Z"
   }
 }
