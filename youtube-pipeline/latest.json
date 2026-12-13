@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-12T13:32:43Z",
+  "updated_at": "2026-12-13T06:23:22Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 13,
-    "video_count": 532,
-    "view_count": 6292
+    "video_count": 533,
+    "view_count": 6335
   },
   "last_run": {
-    "pipeline": "shorts",
-    "started_at": "2026-12-12T13:00:09Z",
-    "finished_at": "2026-12-12T13:09:46Z",
+    "pipeline": "teaching",
+    "started_at": "2026-12-13T06:00:07Z",
+    "finished_at": "2026-12-13T06:23:22Z",
     "status": "success",
-    "duration_seconds": 576.7,
-    "video_url": "https://www.youtube.com/watch?v=EJcI3n2t1o8",
-    "video_title": "Microsoft releases emergency IIS patch for active exploit #Shorts",
+    "duration_seconds": 1395.0,
+    "video_url": "https://www.youtube.com/watch?v=nv4Y7vjtzW0",
+    "video_title": "AI Confidence: How to Tell When a Model Is Sure or Unsure | AI Lesson 159",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-13T06:00:00Z",
+  "next_run_at": "2026-12-13T11:30:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 398,
-    "runs_succeeded": 370,
-    "videos_published": 370
+    "runs_attempted": 399,
+    "runs_succeeded": 371,
+    "videos_published": 371
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-13T13:30:00Z",
+      "next_run_at": "2026-12-13T11:30:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -98,20 +98,20 @@
     "teaching": {
       "last_run": {
         "pipeline": "teaching",
-        "started_at": "2026-12-12T06:00:08Z",
-        "finished_at": "2026-12-12T06:23:00Z",
+        "started_at": "2026-12-13T06:00:07Z",
+        "finished_at": "2026-12-13T06:23:22Z",
         "status": "success",
-        "duration_seconds": 1371.9,
-        "video_url": "https://www.youtube.com/watch?v=t34frZTyW64",
-        "video_title": "Adversarial Testing: How to Break Your Own AI and Make It Safer | AI Lesson 158",
+        "duration_seconds": 1395.0,
+        "video_url": "https://www.youtube.com/watch?v=nv4Y7vjtzW0",
+        "video_title": "AI Confidence: How to Tell When a Model Is Sure or Unsure | AI Lesson 159",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-13T06:00:00Z",
+      "next_run_at": "2026-12-14T05:00:00Z",
       "totals": {
-        "runs_attempted": 161,
-        "runs_succeeded": 158,
-        "videos_published": 158
+        "runs_attempted": 162,
+        "runs_succeeded": 159,
+        "videos_published": 159
       }
     },
     "shorts": {
@@ -137,6 +137,6 @@
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-12T13:09:46Z"
+    "checked_at": "2026-12-13T06:23:22Z"
   }
 }
