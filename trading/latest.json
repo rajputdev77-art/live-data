@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T15:33:00Z",
+  "updated_at": "2026-12-16T16:33:27Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1216.1065570355536,
-    "total_value_usd": 1216.1065570355536,
-    "pnl_usd": 44.58,
-    "pnl_pct": 3.81
+    "balance_usd": 1223.410925761552,
+    "total_value_usd": 1223.410925761552,
+    "pnl_usd": 51.89,
+    "pnl_pct": 4.43
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.40287537528755707
+      "unrealized_pnl": -0.4294671793971997
     },
     {
       "asset": "SPY",
@@ -22,7 +22,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 5.313811928063925
+      "unrealized_pnl": 5.503777646457109
     },
     {
       "asset": "QQQ",
@@ -30,7 +30,7 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.4224184137237645
+      "unrealized_pnl": 3.0066755598963497
     },
     {
       "asset": "GOOG",
@@ -38,7 +38,7 @@
       "entry": 268.68559,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.1856711921145606
+      "unrealized_pnl": 1.1488476845824813
     },
     {
       "asset": "META",
@@ -46,15 +46,7 @@
       "entry": 685.07729,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.888241990804928
-    },
-    {
-      "asset": "AVGO",
-      "size": -0.2882259691598213,
-      "entry": 347.18632,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": -3.5894739876062727
+      "unrealized_pnl": 2.8632109756987396
     },
     {
       "asset": "NVDA",
@@ -62,7 +54,7 @@
       "entry": 126.546695,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.2703315822734824
+      "unrealized_pnl": 2.744895133896831
     },
     {
       "asset": "AAPL",
@@ -70,13 +62,13 @@
       "entry": 332.20602,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.6474539212143118
+      "unrealized_pnl": -0.6863046620889057
     }
   ],
   "last_decision": {
-    "at": "2026-12-16T15:33:00Z",
+    "at": "2026-12-16T16:33:27Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Short is in profit; price above TP but below entry, tightening TP improves risk\u2011reward while SL remains far away."
+    "rationale": "Price is just below EMA20, MACD bearish, RSI neutral; short position is still valid and near TP, no adjustment needed."
   }
 }
