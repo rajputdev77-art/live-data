@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T14:32:35Z",
+  "updated_at": "2026-12-16T15:33:00Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1214.1369354047074,
-    "total_value_usd": 1214.1369354047074,
-    "pnl_usd": 42.61,
-    "pnl_pct": 3.64
+    "balance_usd": 1216.1065570355536,
+    "total_value_usd": 1216.1065570355536,
+    "pnl_usd": 44.58,
+    "pnl_pct": 3.81
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.34797616680313387
+      "unrealized_pnl": -0.40287537528755707
     },
     {
       "asset": "SPY",
@@ -22,7 +22,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 5.213047503524927
+      "unrealized_pnl": 5.313811928063925
     },
     {
       "asset": "QQQ",
@@ -30,15 +30,7 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.073897932541698
-    },
-    {
-      "asset": "MSFT",
-      "size": -0.11263544412155617,
-      "entry": 444.03787,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": 2.2513426144939275
+      "unrealized_pnl": 2.4224184137237645
     },
     {
       "asset": "GOOG",
@@ -46,7 +38,7 @@
       "entry": 268.68559,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.1231828156964834
+      "unrealized_pnl": 1.1856711921145606
     },
     {
       "asset": "META",
@@ -54,7 +46,7 @@
       "entry": 685.07729,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 2.8865635262351304
+      "unrealized_pnl": 1.888241990804928
     },
     {
       "asset": "AVGO",
@@ -62,7 +54,7 @@
       "entry": 347.18632,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -4.831727914685103
+      "unrealized_pnl": -3.5894739876062727
     },
     {
       "asset": "NVDA",
@@ -70,7 +62,7 @@
       "entry": 126.546695,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.2732149063907088
+      "unrealized_pnl": 2.2703315822734824
     },
     {
       "asset": "AAPL",
@@ -78,13 +70,13 @@
       "entry": 332.20602,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.6555854716299272
+      "unrealized_pnl": -0.6474539212143118
     }
   ],
   "last_decision": {
-    "at": "2026-12-16T14:32:35Z",
+    "at": "2026-12-16T15:33:00Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Short position is in profit (~$5) and well within stop\u2011loss distance; no need to adjust."
+    "rationale": "Short is in profit; price above TP but below entry, tightening TP improves risk\u2011reward while SL remains far away."
   }
 }
