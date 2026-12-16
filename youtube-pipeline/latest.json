@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-15T13:33:08Z",
+  "updated_at": "2026-12-16T05:26:04Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 14,
-    "video_count": 541,
-    "view_count": 6420
+    "video_count": 542,
+    "view_count": 6429
   },
   "last_run": {
-    "pipeline": "shorts",
-    "started_at": "2026-12-15T13:00:00Z",
-    "finished_at": "2026-12-15T13:09:22Z",
+    "pipeline": "teaching",
+    "started_at": "2026-12-16T05:00:16Z",
+    "finished_at": "2026-12-16T05:26:04Z",
     "status": "success",
-    "duration_seconds": 562.3,
-    "video_url": "https://www.youtube.com/watch?v=7TBMA_bjTME",
-    "video_title": "Passport\u2011Size Foldables Lead 2026 Trend #Shorts",
+    "duration_seconds": 1548.2,
+    "video_url": "https://www.youtube.com/watch?v=vTCOcdPLOpg",
+    "video_title": "Data Cleaning for LLMs: How deduplication and filtering boost AI | AI Lesson 162",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-16T05:00:00Z",
+  "next_run_at": "2026-12-16T10:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 404,
-    "runs_succeeded": 376,
-    "videos_published": 376
+    "runs_attempted": 405,
+    "runs_succeeded": 377,
+    "videos_published": 377
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-16T13:30:00Z",
+      "next_run_at": "2026-12-16T10:00:00Z",
       "totals": {
         "runs_attempted": 77,
         "runs_succeeded": 77,
@@ -98,20 +98,20 @@
     "teaching": {
       "last_run": {
         "pipeline": "teaching",
-        "started_at": "2026-12-15T05:00:24Z",
-        "finished_at": "2026-12-15T05:23:08Z",
+        "started_at": "2026-12-16T05:00:16Z",
+        "finished_at": "2026-12-16T05:26:04Z",
         "status": "success",
-        "duration_seconds": 1364.6,
-        "video_url": "https://www.youtube.com/watch?v=ESfoaPu6gss",
-        "video_title": "Pretraining: How AI Reads the Internet to Predict the Next Word | AI Lesson 161",
+        "duration_seconds": 1548.2,
+        "video_url": "https://www.youtube.com/watch?v=vTCOcdPLOpg",
+        "video_title": "Data Cleaning for LLMs: How deduplication and filtering boost AI | AI Lesson 162",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-16T05:00:00Z",
+      "next_run_at": "2026-12-17T05:00:00Z",
       "totals": {
-        "runs_attempted": 164,
-        "runs_succeeded": 161,
-        "videos_published": 161
+        "runs_attempted": 165,
+        "runs_succeeded": 162,
+        "videos_published": 162
       }
     },
     "shorts": {
@@ -137,6 +137,6 @@
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-15T13:09:22Z"
+    "checked_at": "2026-12-16T05:26:04Z"
   }
 }
