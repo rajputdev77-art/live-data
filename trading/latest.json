@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T16:31:51Z",
+  "updated_at": "2026-12-17T17:32:16Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1204.8999131894236,
-    "total_value_usd": 1204.8999131894236,
-    "pnl_usd": 33.38,
-    "pnl_pct": 2.85
+    "balance_usd": 1205.7919648057266,
+    "total_value_usd": 1205.7919648057266,
+    "pnl_usd": 34.27,
+    "pnl_pct": 2.93
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.06891469762545417
+      "unrealized_pnl": 0.12467170624244689
     },
     {
       "asset": "SPY",
@@ -22,7 +22,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.3278355934312078
+      "unrealized_pnl": 1.1907299010256829
     },
     {
       "asset": "QQQ",
@@ -30,15 +30,7 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -3.041125468997789
-    },
-    {
-      "asset": "GOOG",
-      "size": -0.11158638646085177,
-      "entry": 268.68559,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": -0.6231441324158442
+      "unrealized_pnl": -3.2361860035585654
     },
     {
       "asset": "META",
@@ -46,7 +38,7 @@
       "entry": 685.07729,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -2.8253243815222944
+      "unrealized_pnl": -3.424463256221268
     },
     {
       "asset": "AAPL",
@@ -54,7 +46,7 @@
       "entry": 332.20602,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.30638055655945295
+      "unrealized_pnl": -0.26030177087098255
     },
     {
       "asset": "NVDA",
@@ -62,7 +54,7 @@
       "entry": 132.83355,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -1.581603312006025
+      "unrealized_pnl": -1.7682800150545777
     },
     {
       "asset": "AVGO",
@@ -70,13 +62,13 @@
       "entry": 381.400605,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.22480190028740543
+      "unrealized_pnl": 0.15315581569312162
     }
   ],
   "last_decision": {
-    "at": "2026-12-17T16:31:51Z",
+    "at": "2026-12-17T17:32:16Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Short is currently profitable (+$1.33) and still within its stop\u2011loss band; no immediate signal to unwind."
+    "rationale": "Short position is in profit (price 715.75 < entry 722.94). Technicals are mixed but no clear reversal signal; keep existing stop."
   }
 }
