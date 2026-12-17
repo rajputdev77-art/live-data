@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T20:35:08Z",
+  "updated_at": "2026-12-17T14:30:53Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1217.4203696468535,
-    "total_value_usd": 1217.4203696468535,
-    "pnl_usd": 45.9,
-    "pnl_pct": 3.92
+    "balance_usd": 1208.1497533504596,
+    "total_value_usd": 1208.1497533504596,
+    "pnl_usd": 36.63,
+    "pnl_pct": 3.13
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.29565035871641815
+      "unrealized_pnl": -0.08570377627012893
     },
     {
       "asset": "SPY",
@@ -22,7 +22,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 4.252481718780232
+      "unrealized_pnl": 2.924373565840038
     },
     {
       "asset": "QQQ",
@@ -30,7 +30,7 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.9876603585657574
+      "unrealized_pnl": -0.7882225176961883
     },
     {
       "asset": "GOOG",
@@ -38,7 +38,7 @@
       "entry": 268.68559,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.7315145992188947
+      "unrealized_pnl": 0.13285363585642396
     },
     {
       "asset": "META",
@@ -46,7 +46,7 @@
       "entry": 685.07729,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.9920878639713896
+      "unrealized_pnl": -0.7980310880829032
     },
     {
       "asset": "NVDA",
@@ -54,7 +54,7 @@
       "entry": 126.546695,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.1470201042736416
+      "unrealized_pnl": -1.988298641282877
     },
     {
       "asset": "AAPL",
@@ -62,7 +62,7 @@
       "entry": 332.20602,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.5814980122876799
+      "unrealized_pnl": -0.5959541019154327
     },
     {
       "asset": "TSLA",
@@ -70,21 +70,13 @@
       "entry": 360.88946500000003,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -1.061327152795097
-    },
-    {
-      "asset": "AVGO",
-      "size": 0.1980254038303771,
-      "entry": 353.966895,
-      "tp": null,
-      "sl": null,
-      "unrealized_pnl": 1.988789923335873
+      "unrealized_pnl": -2.0953894016241175
     }
   ],
   "last_decision": {
-    "at": "2026-12-16T20:35:08Z",
+    "at": "2026-12-17T14:30:53Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Short is in profit (entry 722.94 \u2192 price 697.22). TP 687.25 still below current price; SL at mandatory 5% above entry (~759) is intact. No additional edge to add."
+    "rationale": "Short is in profit; price below entry and technical indicators (long\u2011term EMA20/50) still support bearish bias."
   }
 }
