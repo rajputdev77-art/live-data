@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T17:32:16Z",
+  "updated_at": "2026-12-17T18:32:39Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1205.7919648057266,
-    "total_value_usd": 1205.7919648057266,
-    "pnl_usd": 34.27,
-    "pnl_pct": 2.93
+    "balance_usd": 1204.3643088315262,
+    "total_value_usd": 1204.3643088315262,
+    "pnl_usd": 32.84,
+    "pnl_pct": 2.8
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.12467170624244689
+      "unrealized_pnl": 0.11094690412134141
     },
     {
       "asset": "SPY",
@@ -22,7 +22,7 @@
       "entry": 722.93835,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 1.1907299010256829
+      "unrealized_pnl": 0.8818291241602375
     },
     {
       "asset": "QQQ",
@@ -30,7 +30,7 @@
       "entry": 646.0018375000001,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -3.2361860035585654
+      "unrealized_pnl": -3.5810086547015683
     },
     {
       "asset": "META",
@@ -38,7 +38,7 @@
       "entry": 685.07729,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -3.424463256221268
+      "unrealized_pnl": -3.430301393855374
     },
     {
       "asset": "AAPL",
@@ -46,7 +46,7 @@
       "entry": 332.20602,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -0.26030177087098255
+      "unrealized_pnl": -0.25262197325623403
     },
     {
       "asset": "NVDA",
@@ -54,7 +54,7 @@
       "entry": 132.83355,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": -1.7682800150545777
+      "unrealized_pnl": -3.144267971396314
     },
     {
       "asset": "AVGO",
@@ -62,13 +62,29 @@
       "entry": 381.400605,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.15315581569312162
+      "unrealized_pnl": 0.768386986705866
+    },
+    {
+      "asset": "MSFT",
+      "size": -0.06811293123999591,
+      "entry": 440.32472750000005,
+      "tp": null,
+      "sl": null,
+      "unrealized_pnl": -0.0548494704219558
+    },
+    {
+      "asset": "TSLA",
+      "size": 0.0797172694177982,
+      "entry": 376.51816499999995,
+      "tp": null,
+      "sl": null,
+      "unrealized_pnl": 0.053556851699309974
     }
   ],
   "last_decision": {
-    "at": "2026-12-17T17:32:16Z",
+    "at": "2026-12-17T18:32:39Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Short position is in profit (price 715.75 < entry 722.94). Technicals are mixed but no clear reversal signal; keep existing stop."
+    "rationale": "Short is in profit, TP still far, SL untouched; exposure within limits."
   }
 }
