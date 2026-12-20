@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-19T13:31:18Z",
+  "updated_at": "2026-12-20T06:23:35Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 15,
-    "video_count": 552,
-    "view_count": 6563
+    "video_count": 553,
+    "view_count": 6573
   },
   "last_run": {
-    "pipeline": "shorts",
-    "started_at": "2026-12-19T13:00:10Z",
-    "finished_at": "2026-12-19T13:10:08Z",
+    "pipeline": "teaching",
+    "started_at": "2026-12-20T06:00:18Z",
+    "finished_at": "2026-12-20T06:23:34Z",
     "status": "success",
-    "duration_seconds": 597.5,
-    "video_url": "https://www.youtube.com/watch?v=ILiw_gfJw-w",
-    "video_title": "ChatGPT on Apple Watch lets you call your Dot #Shorts",
+    "duration_seconds": 1396.0,
+    "video_url": "https://www.youtube.com/watch?v=rv9dV_7d_Rw",
+    "video_title": "Supervised Fine\u2011Tuning: How LLMs Learn to Follow Your Instructions | AI Lesson 166",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-20T06:00:00Z",
+  "next_run_at": "2026-12-20T11:30:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 412,
-    "runs_succeeded": 384,
-    "videos_published": 384
+    "runs_attempted": 413,
+    "runs_succeeded": 385,
+    "videos_published": 385
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-20T13:30:00Z",
+      "next_run_at": "2026-12-20T11:30:00Z",
       "totals": {
         "runs_attempted": 78,
         "runs_succeeded": 78,
@@ -98,20 +98,20 @@
     "teaching": {
       "last_run": {
         "pipeline": "teaching",
-        "started_at": "2026-12-19T06:00:06Z",
-        "finished_at": "2026-12-19T06:22:41Z",
+        "started_at": "2026-12-20T06:00:18Z",
+        "finished_at": "2026-12-20T06:23:34Z",
         "status": "success",
-        "duration_seconds": 1354.8,
-        "video_url": "https://www.youtube.com/watch?v=aW5mUs1JBkQ",
-        "video_title": "How much compute does it take: understand FLOPs and GPU-hours | AI Lesson 165",
+        "duration_seconds": 1396.0,
+        "video_url": "https://www.youtube.com/watch?v=rv9dV_7d_Rw",
+        "video_title": "Supervised Fine\u2011Tuning: How LLMs Learn to Follow Your Instructions | AI Lesson 166",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-20T06:00:00Z",
+      "next_run_at": "2026-12-21T05:00:00Z",
       "totals": {
-        "runs_attempted": 168,
-        "runs_succeeded": 165,
-        "videos_published": 165
+        "runs_attempted": 169,
+        "runs_succeeded": 166,
+        "videos_published": 166
       }
     },
     "shorts": {
@@ -137,6 +137,6 @@
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-19T13:10:08Z"
+    "checked_at": "2026-12-20T06:23:34Z"
   }
 }
