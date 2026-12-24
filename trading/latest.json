@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T18:34:03Z",
+  "updated_at": "2026-12-24T19:34:23Z",
   "mode": "paper",
   "account": {
-    "balance_usd": 1212.0678555535314,
-    "total_value_usd": 1212.0678555535314,
-    "pnl_usd": 40.54,
-    "pnl_pct": 3.46
+    "balance_usd": 1211.6707801403932,
+    "total_value_usd": 1211.6707801403932,
+    "pnl_usd": 40.15,
+    "pnl_pct": 3.43
   },
   "open_positions": [
     {
@@ -14,7 +14,7 @@
       "entry": 256.5732225,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.714409297383711
+      "unrealized_pnl": 0.7427167017584902
     },
     {
       "asset": "AAPL",
@@ -30,7 +30,7 @@
       "entry": 381.400605,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 3.592571031115895
+      "unrealized_pnl": 3.124323416317797
     },
     {
       "asset": "NVDA",
@@ -38,7 +38,7 @@
       "entry": 140.08000499999997,
       "tp": null,
       "sl": null,
-      "unrealized_pnl": 0.167171637792472
+      "unrealized_pnl": 0.21003643507769906
     },
     {
       "asset": "GOOG",
@@ -90,9 +90,9 @@
     }
   ],
   "last_decision": {
-    "at": "2026-12-24T18:34:03Z",
+    "at": "2026-12-24T19:34:23Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Price 740.08 is well within entry\u2011TP\u2011SL range; no adjustment needed."
+    "rationale": "Price above EMA20, MACD positive, RSI neutral; position within risk limits."
   }
 }
