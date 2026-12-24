@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:34:23Z",
+  "updated_at": "2026-12-24T20:34:45Z",
   "mode": "paper",
   "account": {
     "balance_usd": 1211.6707801403932,
@@ -90,9 +90,9 @@
     }
   ],
   "last_decision": {
-    "at": "2026-12-24T19:34:23Z",
+    "at": "2026-12-24T20:34:45Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Price above EMA20, MACD positive, RSI neutral; position within risk limits."
+    "rationale": "Price above entry and EMA20, modest bullish MACD, RSI ~60; position within risk limits."
   }
 }
