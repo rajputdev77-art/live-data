@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:31:27Z",
+  "updated_at": "2026-12-25T18:31:48Z",
   "mode": "paper",
   "account": {
     "balance_usd": 1211.6707801403932,
@@ -90,9 +90,9 @@
     }
   ],
   "last_decision": {
-    "at": "2026-12-25T17:31:27Z",
+    "at": "2026-12-25T18:31:48Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "price above EMA20/50, RSI moderate; position already profitable and within risk limits"
+    "rationale": "Position is profitable, price above EMA20/50, within risk limits; hold and keep existing TP/SL."
   }
 }
