@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:32:09Z",
+  "updated_at": "2026-12-25T20:32:30Z",
   "mode": "paper",
   "account": {
     "balance_usd": 1211.6707801403932,
@@ -90,9 +90,9 @@
     }
   ],
   "last_decision": {
-    "at": "2026-12-25T19:32:09Z",
+    "at": "2026-12-25T20:32:30Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Price 740.08 is above EMA20/50 and RSI 70; stop\u2011loss raised to mandatory 5% floor (entry\u202f\u00d7\u202f0.95) to meet risk policy."
+    "rationale": "Price 740.08 is above EMA20/50, RSI 70 indicates strength; keep position within risk limits."
   }
 }
