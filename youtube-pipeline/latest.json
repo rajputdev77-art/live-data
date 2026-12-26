@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-26T06:20:58Z",
+  "updated_at": "2026-12-26T13:07:43Z",
   "channel": {
     "id": "UCp5CgkVkHtB5Kyfv71SFiqw",
     "title": "Dev Rajput",
     "subscriber_count": 15,
-    "video_count": 577,
-    "view_count": 11561
+    "video_count": 578,
+    "view_count": 12589
   },
   "last_run": {
-    "pipeline": "teaching",
-    "started_at": "2026-12-26T06:00:22Z",
-    "finished_at": "2026-12-26T06:20:58Z",
+    "pipeline": "shorts",
+    "started_at": "2026-12-26T13:00:09Z",
+    "finished_at": "2026-12-26T13:07:43Z",
     "status": "success",
-    "duration_seconds": 1236.2,
-    "video_url": "https://www.youtube.com/watch?v=iRYmb59nmKs",
-    "video_title": "Reward Hacking: Why AI Can Game the Score and What It Means | AI Lesson 172",
+    "duration_seconds": 453.2,
+    "video_url": "https://www.youtube.com/watch?v=EV68O0zTuX8",
+    "video_title": "Linux Anacron Backdoor Found in Debian Packages #Shorts",
     "error": null,
     "stage_timings": {}
   },
-  "next_run_at": "2026-12-26T11:30:00Z",
+  "next_run_at": "2026-12-27T06:00:00Z",
   "schedule": {
     "monday": "14:00 IST",
     "tuesday": "14:00 IST",
@@ -29,9 +29,9 @@
     "sunday": "17:00 IST"
   },
   "totals": {
-    "runs_attempted": 425,
-    "runs_succeeded": 397,
-    "videos_published": 397
+    "runs_attempted": 426,
+    "runs_succeeded": 398,
+    "videos_published": 398
   },
   "backfill": {
     "ran_at": "2026-05-14T14:09:36Z",
@@ -79,7 +79,7 @@
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-26T11:30:00Z",
+      "next_run_at": "2026-12-27T11:30:00Z",
       "totals": {
         "runs_attempted": 80,
         "runs_succeeded": 80,
@@ -117,26 +117,26 @@
     "shorts": {
       "last_run": {
         "pipeline": "shorts",
-        "started_at": "2026-12-25T13:00:09Z",
-        "finished_at": "2026-12-25T13:06:03Z",
+        "started_at": "2026-12-26T13:00:09Z",
+        "finished_at": "2026-12-26T13:07:43Z",
         "status": "success",
-        "duration_seconds": 353.9,
-        "video_url": "https://www.youtube.com/watch?v=RgY7354EErM",
-        "video_title": "Modern Warfare 4's Meaningful Growth? #Shorts",
+        "duration_seconds": 453.2,
+        "video_url": "https://www.youtube.com/watch?v=EV68O0zTuX8",
+        "video_title": "Linux Anacron Backdoor Found in Debian Packages #Shorts",
         "error": null,
         "stage_timings": {}
       },
-      "next_run_at": "2026-12-26T13:00:00Z",
+      "next_run_at": "2026-12-27T13:00:00Z",
       "totals": {
-        "runs_attempted": 131,
-        "runs_succeeded": 128,
-        "videos_published": 128
+        "runs_attempted": 132,
+        "runs_succeeded": 129,
+        "videos_published": 129
       }
     }
   },
   "health": {
     "youtube_token": "ok",
     "detail": null,
-    "checked_at": "2026-12-26T06:20:58Z"
+    "checked_at": "2026-12-26T13:07:43Z"
   }
 }
