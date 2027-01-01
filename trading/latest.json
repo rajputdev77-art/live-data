@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:30:39Z",
+  "updated_at": "2027-01-01T16:31:01Z",
   "mode": "paper",
   "account": {
     "balance_usd": 1195.8331467961277,
@@ -90,9 +90,9 @@
     }
   ],
   "last_decision": {
-    "at": "2027-01-01T15:30:39Z",
+    "at": "2027-01-01T16:31:01Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Price 722.28 is above entry, loss <2%, SL at 5% distance, no adverse signal."
+    "rationale": "Price near EMA20, MACD positive, RSI neutral; position within risk limits, no reason to adjust."
   }
 }
