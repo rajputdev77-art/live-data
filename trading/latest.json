@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:31:45Z",
+  "updated_at": "2027-01-01T19:32:08Z",
   "mode": "paper",
   "account": {
     "balance_usd": 1195.8331467961277,
@@ -90,9 +90,9 @@
     }
   ],
   "last_decision": {
-    "at": "2027-01-01T18:31:45Z",
+    "at": "2027-01-01T19:32:08Z",
     "asset": "SPY",
     "action": "hold",
-    "rationale": "Price near EMA20, neutral MACD, RSI 53; no edge to adjust and position within limits."
+    "rationale": "Price remains above mandatory SL and below TP; momentum neutral, keep position."
   }
 }
